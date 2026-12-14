@@ -1,7 +1,6 @@
 <img src="Assets/Git Cover.png"/>
 <h1 align="center">Hi 👋, I'm MD. Toufiqur Rahaman</h1>
-<h3 align="center">A Passionate Full Stack Web Developer From Bangladesh</h3>
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Welcome+to+My+Portfolio;Full+Stack+Web+Developer;Next.js+%7C+React+%7C+Django;Building+Modern+Web+Applications" alt="Typing SVG" />
 <table>
   <tr>
     <td>
